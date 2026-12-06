@@ -12,7 +12,7 @@ Final-Year Computer Science Student at Antonine University, Lebanon
 
 ## About me
 
-I am a final-year Computer Science student and developer focused on building web and mobile applications with React, Next.js and React Native. I also use Figma and Figma Make to support UI/UX design, with a focus on intuitive and user-centered interfaces. My background includes object-oriented programming, databases and cloud development, alongside an interest in artificial intelligence and data analysis. I value clean code, thoughtful design and practical problem-solving.
+I am a final-year Computer Science student at Antonine University and a developer focused on web and mobile application development. I combine development with UI/UX design to build intuitive, functional and user-centered digital experiences. My background includes object-oriented programming, databases and cloud development, alongside an interest in artificial intelligence and data analysis. I value clean code, thoughtful design and practical problem-solving.
 
 ## Technical stack
 
