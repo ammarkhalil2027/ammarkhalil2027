@@ -24,11 +24,11 @@ I am a final-year Computer Science student at Antonine University and a develope
 | Area | Technologies |
 | :--- | :--- |
 | Web & Mobile | React, Next.js, React Native, JavaScript, HTML5, CSS3 |
-| UI/UX Design | Figma, Figma Make |
-| Programming | C++, Java, OOP, JavaFX |
+| UI/UX Design | Figma, Figma Make, Google Stitch |
+| Programming Languages & Concepts | C++, Java, Python, OOP, JavaFX |
 | Databases | SQL, PL/SQL, NoSQL |
 | Cloud & DevOps | Microsoft Azure, Azure DevOps, CI/CD, .NET, Git, GitHub |
-| AI & Data — Additional Knowledge | Python, AI Models, Data Analysis |
+| AI & Data — Additional Knowledge | AI Models, Data Analysis |
 | Development Environments | Linux, Fedora, Kali Linux, Ubuntu, CentOS, Windows |
 
 </details>
